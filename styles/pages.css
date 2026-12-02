@@ -1,0 +1,311 @@
+/***************************************
+Author: Nicholas Rodriguez
+	 Date 12/1/2026
+	 HOMEWORK 10- Create a page that uses a table
+****************************************/
+
+h1 {
+    font-family: 'Creepster';
+}
+
+h2 {
+    padding-left: 0;
+}
+
+section ul{
+    list-style-type: none;
+    padding-left: 0;
+    
+}
+
+section li{
+    padding-bottom: 10px;
+}
+
+section {
+    padding-left: 20px;
+    font-size: 120%;
+}
+
+
+section ul a{
+    padding-bottom: 10px;
+    font-size: 20px;
+    padding-left: 0;
+}
+
+
+figcaption a {
+    color: color-mix(in srgb, gold 90%, black 10%)
+}
+
+.costume-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.costume-detail figure {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.costume-detail img {
+    max-width: 250px;
+    height: auto;
+    margin-left: -28px;
+}
+
+
+.costume-detail > ul {
+    margin-top: 5px;
+
+}
+
+.creepster-regular {
+  font-family: "Creepster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.deranged-cat h2:first-of-type::first-letter{
+    font-size: inherit;
+}
+
+.deranged-cat h2{
+    font-size: 150%;
+}
+
+.deranged-cat {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.deranged-cat figure {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+}
+
+.deranged-cat figure img {
+    display: block;
+    max-width: 100%;
+    width: 200px;
+    height: auto;
+}
+
+.deranged-cat figure figcaption {
+    max-width: 100%;
+    text-align: left;
+    margin: 0;
+    gap: 10px;
+    line-height: 1.3;
+}
+
+/* Also bought section */
+.also-bought aside {
+    background-color: beige;
+    border-radius: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    width: 100%;
+    margin-left: -10px;
+}
+
+.also-bought p{
+    line-height: 1.3;
+    margin-top: 5px;
+}
+
+.also-bought ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.also-bought li {
+    flex: 1;
+    min-width: 0;
+}
+
+.also-bought figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.also-bought figure img {
+    display: block;
+    width: 100%;
+    max-width: 120px;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    margin: 0;
+}
+
+.also-bought figcaption {
+    text-align: center;
+    overflow-wrap: break-word;
+    text-decoration: underline;
+    text-decoration-color: green;
+}
+
+.also-bought figcaption a {
+    color: green;
+    font-weight: normal;
+}
+
+.personal-vid {
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+
+    .props-layout {
+        display: flex;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .deranged-cat {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .deranged-cat figure {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .deranged-cat figure img {
+        width: 200px;
+    }
+
+    .also-bought {
+        flex: 0 0 250px;
+        min-width: 0;
+        
+    }
+
+    .also-bought ul {
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .personal-vid {
+        text-align: left;
+    }
+
+    
+}
+
+ th, td {
+        padding: .5em 1.5em;
+        text-align: left;
+    }
+
+    .right {
+    text-align: center;
+    }
+
+    td.right {
+    background-color: red;
+    }
+
+    tbody th:not(.right),
+tbody td:not(.right) {
+    color: blue;
+    text-decoration: underline;
+} 
+
+
+.product-list section td a {
+    font-size: 20px;
+    padding: 0;
+}
+
+@media screen and (max-width: 640px){
+    
+    .product-list section thead{
+        display: none;
+    }
+
+    .product-list section table tr {
+        display: flex;
+        flex-wrap: wrap;
+    }
+.product-list section tbody td:first-child {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .product-list section tbody td:first-child a{
+        color: green;
+        text-decoration: underline;
+        background-color: #F5DEB3;
+    }
+
+    .product-list section tbody td.right{
+        background-color: transparent;
+        text-align: right;
+        margin-left: auto;
+    }
+
+    .product-list section tbody td {
+        padding: .3em 1em;
+    }
+    
+}
+
+form label{
+    display: block;
+    margin-bottom: 0.25em;
+    font-size: 0.9em;
+}
+
+form input{
+    width: 100%;
+    font-size: inherit;
+    padding: .2em;
+    margin-bottom: 0.7em;
+    box-sizing: border-box;
+}
+
+form button {
+    font-size: inherit;
+    font-weight: bold;
+    background-color: gold;
+}
+
+form input, button{
+    border-radius: 5px;
+}
+
+.user-info {
+    border-color: red;
+}
+
+form input.user-info:focus {
+    border: 1px solid red;
+    outline: none;
+}
+
+.user-zip {
+    border-color: green;
+}
+
+.confirm-email p{
+    padding: .2em;
+    margin-bottom: 0.7em;
+    line-height: 1.5;
+}

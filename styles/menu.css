@@ -1,0 +1,123 @@
+/***************************************
+Author: Nicholas Rodriguez
+	 Date 10/16/2026
+	 HOMEWORK 6- Responsive Web Design
+****************************************/
+
+body nav {
+background-color: black;
+padding: 1px 0;
+position: relative;
+}
+
+
+#checkbox-toggle {
+    display: none;
+}
+
+
+.menu-btn {
+    display: block;
+    padding: 1em;
+    color: white;
+}
+
+.menu-btn::after {
+    content: "\2630";
+}
+
+
+.menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    list-style: none;
+    z-index: 10;
+}
+
+#checkbox-toggle:checked ~ .menu {
+    display: block;
+}
+
+.menu li:has(.submenu) {
+    position: relative;
+}
+
+.menu li:has(.submenu) > a::after {
+    content: "\25b6";
+    font-size: small;
+    margin-left: 0.5em;
+}
+
+.submenu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    display: none;
+    background-color: black;
+    padding: 1em;
+    z-index: 11;
+}
+
+.menu li:has(.submenu):hover > .submenu {
+    display: block;
+}
+
+.menu a {
+    display: block;
+    padding: 0.5em 1em;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    background-color: gray;
+}
+
+.submenu a {
+    display: block;
+    padding: 0.5em 0;
+}
+
+.current {
+    color: blue;
+    font-weight: bold;
+}
+
+
+@media only screen and (min-width: 800px) {
+     body nav {
+        display: block;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    #checkbox-toggle {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        position: static;
+        justify-content: space-around;
+    }
+
+    .menu li:has(.submenu) > a::after {
+        content: "\25bc";
+        font-size: small;
+    }
+
+    .submenu {
+        top: 100%;
+        left: 0;
+    }
+}

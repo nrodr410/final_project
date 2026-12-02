@@ -1,0 +1,247 @@
+/***************************************
+Author: Nicholas Rodriguez
+	 Date 10/16/2026
+	 HOMEWORK 6- Responsive Web Design
+****************************************/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 auto;
+    max-width: 1000px;
+    background-repeat: repeat;
+    font-size: clamp(1rem, 1.2vw, 1.2rem);
+    line-height: 1;
+}
+
+header {
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid black;
+    background-image: linear-gradient(45deg, white 0%, red 75%);
+}
+
+header h3 {
+    padding-bottom: -50px;
+}
+
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    margin-top: -1px;
+    background-color: white;
+    border: 2px solid black;
+    min-height: calc(100vh - 100px);
+}
+
+main section {
+    box-sizing: border-box;
+    padding-bottom: 3%;
+    order: 1;
+    width: 100%
+}
+
+
+
+header img {
+    float: left;
+    width: 10%;
+    
+}
+
+section img {
+    height: auto;
+    padding-left: 20px;
+    width: 200px;
+}
+
+
+.gundam-info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.gundam-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.gundam-info img {
+    width: 300px;
+    height: auto;
+    padding-left: 0;
+}
+
+.gundam-media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 300px;
+    flex-shrink: 0;
+    color: red;
+}
+
+.gundam-media img {
+    width: 100%;
+    height: auto;
+    padding-left: 0;
+}
+
+.gundam-media video {
+    width: 100%;
+    height: auto;
+}
+
+
+section a {
+    display: block;
+    padding-left: 20px;
+}
+
+
+h1 {
+    font-size: clamp(3rem, 6vw, 3rem);
+    line-height: 1.1;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: -30px;
+
+}
+
+h2 {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    line-height: 1.2;
+    padding-left: 20px;
+}
+
+section h2:first-of-type:first-letter {
+    font-size: 200%;
+    
+}
+
+
+h3 {
+    font-size: clamp(1.5rem, 4vw, 1.5rem);
+    line-height: 1.3;
+    padding-left: 20px;
+    margin-bottom: auto;
+}
+ 
+
+main p {
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+main a:link, main a:visited {
+    color: gold;
+    font-weight: bold;
+}
+
+main a:focus, main a:hover {
+    color: green;
+}
+
+ul p {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+aside {
+    background-color: rgb(110, 110, 246);
+    border-radius: 10px;
+    box-sizing: border-box;
+    align-self: stretch;
+    margin: 10px;
+    order: 2;
+    width: auto;
+}
+
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid black;
+    font-size: 80%;
+    text-align: center;
+    padding: 15px;
+    background-color: white;
+}
+
+
+@media only screen and (min-width: 1000px) {
+    body {
+        background-image: url("../images/Mobile\ Suit\ Gundam_\ Extreme\ VS\ Force\ Poster.jpg");
+        box-shadow: 0 0 10px black;
+        }    
+}
+
+@media only screen and (min-width: 800px) {
+    body {
+        margin: 0 auto;
+        max-width: 1000px;
+    }
+
+    header {
+        text-align: left;
+        padding: 0.5em 20px;
+        background-image: linear-gradient(45deg, white 0%, red 75%, gold 100%);
+    }
+
+    h1 {
+        text-indent: 1%;
+        padding-left: 20px;
+        margin-bottom: 0.4em;
+    }
+
+    header h3{
+        text-indent: 1%;
+        margin-top: -25px;
+        margin-bottom: 5px;
+        padding-left: 50px;
+    
+    }
+
+    header img {
+    float: left;
+    width: 6%;
+    
+}
+
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main section {
+        order: 2;
+        width: 68%;
+    }
+
+    section img {
+    float: none;
+    max-width: 100%;
+    height: auto;
+}
+
+    aside {
+        order: 1;
+        width: 25%;
+        align-self: flex-start;
+        min-height: 250px;
+        font-size: 1.1em;
+        line-height: 1.3;
+    }
+
+
+}
+
